@@ -1,0 +1,10 @@
+Dental panoramic radiograph crops and reference labels for med-dental-pbl-001
+
+The de-identified images and associated reference labels in this task are
+licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+https://creativecommons.org/licenses/by/4.0/
+
+Source: Hospital-provided dental radiographs and licensed dentists' annotations.
+The images are cropped from panoramic radiographs. Please credit the task
+contributors, cite the task ID and source, link to the license, and indicate
+any changes.
